@@ -1,22 +1,3 @@
-// #include<stdio.h>
-// int main(){
-// int n,;
-// scanf("%d",&n);
-// int g[n];
-// for(int i=0;i<n;i++){
-//     scanf("%d",&g[i]);
-// }
-// int sum = 0;
-// for(int i=0;i<n;i++){
-//     printf("%d ",g[i],);
-
-// int sum += i;
-// printf("%d",i);
-// }
-// return 0;
-// }
-
-
 #include <stdio.h>
 
 int main() {
